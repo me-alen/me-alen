@@ -8,7 +8,7 @@
   <a href="https://pour-an-ocean.vercel.app"><img src="assets/card-pour-an-ocean.svg" width="49%" alt="01, Pour an Ocean: a browser sandbox where you pour sand, flood it with water and watch a seabed grow." /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=alenfrancis.earworm"><img src="assets/card-earworm.svg" width="49%" alt="02, Earworm: a VS Code extension that controls Spotify while you code." /></a>
   <a href="https://github.com/me-alen/PrepRoute"><img src="assets/card-preproute.svg" width="49%" alt="03, PrepRoute: an admin console for building and publishing MCQ tests." /></a>
-  <a href="https://codart-ten.vercel.app"><img src="assets/card-codart.svg" width="49%" alt="04, Codart: a statically prerendered landing page for a software studio." /></a>
+  <a href="https://www.codart.in"><img src="assets/card-codart.svg" width="49%" alt="04, Codart: a statically prerendered landing page for a software studio." /></a>
   <a href="https://dvd-bounce-mu.vercel.app"><img src="assets/card-dvd-bounce.svg" width="49%" alt="05, DVD Bounce: the bouncing DVD screensaver rebuilt in React." /></a>
   <a href="https://github.com/me-alen/BlackRed-VSCode-Theme"><img src="assets/card-blackred.svg" width="49%" alt="06, BlackRed: a pure black VS Code colour theme with a tint of red." /></a>
 </p>

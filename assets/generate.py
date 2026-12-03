@@ -216,7 +216,7 @@ PROJECTS = [
      "React 19 / TanStack Query / Zod", "github.com/me-alen/PrepRoute", motif_quiz),
     ("codart", "04", "LANDING PAGE", "Codart",
      "Engineering the Future. A fully static, prerendered site for a software studio.",
-     "Next.js 16 / Tailwind v4", "codart-ten.vercel.app", motif_code),
+     "Next.js 16 / Tailwind v4", "codart.in", motif_code),
     ("dvd-bounce", "05", "TINY TOY", "DVD Bounce",
      "The screensaver everyone waited on, rebuilt. New colour on every wall it hits.",
      "React", "dvd-bounce-mu.vercel.app", motif_dvd),
