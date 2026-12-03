@@ -207,7 +207,7 @@ def motif_theme():
 PROJECTS = [
     ("pour-an-ocean", "01", "BROWSER SANDBOX", "Pour an Ocean",
      "Pour sand, flood it with water, and watch a living seabed take hold under a day and night sky.",
-     "React / TypeScript", "sand-drop.vercel.app", motif_ocean),
+     "React / TypeScript", "pour-an-ocean.vercel.app", motif_ocean),
     ("earworm", "02", "VS CODE EXTENSION", "Earworm",
      "Control Spotify without leaving the editor, through the desktop app or the Web API.",
      "TypeScript / VS Code API", "VS Code Marketplace", motif_equalizer),
