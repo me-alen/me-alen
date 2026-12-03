@@ -1,0 +1,42 @@
+# Redraws assets/contributions.py's skyline and force-pushes it to the `output` branch,
+# so main never collects a commit per day. README.md loads it from that branch.
+name: Contribution skyline
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/contributions.py
+      - assets/generate.py
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+
+concurrency: contributions
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw
+        run: python3 assets/contributions.py "$RUNNER_TEMP/out/contributions.svg"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to the output branch
+        working-directory: ${{ runner.temp }}/out
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contributions.svg
+          git commit -q -m "Contribution skyline"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

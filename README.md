@@ -27,9 +27,7 @@
 
 ### Activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=me-alen&background=0A0A0A&border=232323&stroke=232323&ring=E5484D&fire=E5484D&currStreakNum=EDEDED&sideNums=EDEDED&currStreakLabel=E5484D&sideLabels=8A8A8A&dates=5A5A5A&border_radius=16" width="62%" alt="GitHub contribution streak for me-alen" />
-</p>
+<img src="https://raw.githubusercontent.com/me-alen/me-alen/output/contributions.svg" width="100%" alt="The last year of contributions as an isometric skyline, one column per day, with the yearly total, current streak, longest streak and best day. Redrawn every six hours." />
 
 <p align="center">
   <sub>Currently shipping client web apps and digging into coding agents.</sub>
