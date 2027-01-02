@@ -207,7 +207,7 @@ def motif_theme():
 PROJECTS = [
     ("pour-an-ocean", "01", "BROWSER SANDBOX", "Pour an Ocean",
      "Pour sand, flood it with water, and watch a living seabed take hold under a day and night sky.",
-     "React / TypeScript", "pour-an-ocean.vercel.app", motif_ocean),
+     "React / TypeScript", "alfrano.com/pour-an-ocean", motif_ocean),
     ("earworm", "02", "VS CODE EXTENSION", "Earworm",
      "Control Spotify without leaving the editor, through the desktop app or the Web API.",
      "TypeScript / VS Code API", "VS Code Marketplace", motif_equalizer),
@@ -219,7 +219,7 @@ PROJECTS = [
      "Next.js 16 / Tailwind v4", "codart.in", motif_code),
     ("dvd-bounce", "05", "TINY TOY", "DVD Bounce",
      "The screensaver everyone waited on, rebuilt. New colour on every wall it hits.",
-     "React", "dvd-bounce-mu.vercel.app", motif_dvd),
+     "React", "alfrano.com/dvd-bounce", motif_dvd),
     ("blackred", "06", "COLOUR THEME", "BlackRed",
      "Pure black with a tint of red. The theme this whole page is wearing.",
      "VS Code theme", "github.com/me-alen", motif_theme),
